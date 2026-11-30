@@ -128,6 +128,7 @@ A complete GEO measurement should include:
 - [r/SEO](https://reddit.com/r/SEO) — SEO community with growing GEO discussion
 - [r/ChatGPT](https://reddit.com/r/ChatGPT) — AI user community
 - [Twitter/X #GEO](https://x.com/search?q=%23GEO%20AI) — Follow the conversation
+- [The GEO Community](https://thegeocommunity.com/) — Community for GEO practitioners with guided learning paths, technical guides, and AI search experiments.
 
 ---
 
